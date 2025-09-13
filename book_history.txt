@@ -1,0 +1,13 @@
+Added|The Hobbit|J.R.R. Tolkien|920.5|12
+Added|1984|George Orwell|750.99|7
+Added|Pride and Prejudice|Jane Austen|680|8
+Added|The Catcher in the Rye|J.D. Salinger|810|7
+Added|Wuthering Heights|Emily Bronte|740.75|9
+Added|Life of Pi|Yann Martel|860|6
+Added|The Great Gatsby|The Great Gatsby|695|11
+Added|Little Women|Louisa May Alcott|770|10
+Added|The Alchemist|Paulo Coelho|880|16
+Added|Brave New World|Aldous Huxley|765.5|7
+Added|Anna Karenina|Leo Tolstoy|990|5
+Deleted|Anna Karenina|Leo Tolstoy|990|5
+Updated|The Alchemist - Special Edition|Paulo Coelho|920|18

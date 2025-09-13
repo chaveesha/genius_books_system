@@ -1,0 +1,11 @@
+B001|The Hobbit|J.R.R. Tolkien|920.5|12
+B002|1984|George Orwell|750.99|7
+B003|Pride and Prejudice|Jane Austen|680|8
+B004|The Catcher in the Rye|J.D. Salinger|810|7
+B005|Wuthering Heights|Emily Bronte|740.75|9
+B006|Life of Pi|Yann Martel|860|6
+B007|The Great Gatsby|The Great Gatsby|695|11
+B008|Little Women|Louisa May Alcott|770|10
+B009|The Alchemist - Special Edition|Paulo Coelho|920|18
+B010|Brave New World|Aldous Huxley|765.5|7
+22|1esd|sdf|234|21
